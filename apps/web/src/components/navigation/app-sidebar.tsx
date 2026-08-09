@@ -17,7 +17,7 @@ export function AppSidebar({ className }: { className?: string }) {
         className,
       )}
     >
-      <BrandLockup className="px-2 py-2" />
+      <BrandLockup className="px-2 py-2" label="Dashboard" />
 
       <nav className="mt-6 flex flex-col gap-0.5" aria-label="Principal">
         {navItems.map(({ label, href, icon: Icon }) => {

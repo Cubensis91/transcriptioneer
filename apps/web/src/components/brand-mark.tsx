@@ -14,19 +14,19 @@ export function BrandMark({ className }: { className?: string }) {
   );
 }
 
-export function Wordmark({ className }: { className?: string }) {
+export function Wordmark({ className, label = "Transcriptioneer" }: { className?: string; label?: string }) {
   return (
     <span className={cn("font-display text-lg font-medium tracking-tight text-text", className)}>
-      Transcriptioneer
+      {label}
     </span>
   );
 }
 
-export function BrandLockup({ className }: { className?: string }) {
+export function BrandLockup({ className, label }: { className?: string; label?: string }) {
   return (
     <div className={cn("flex items-center gap-2.5", className)}>
       <BrandMark />
-      <Wordmark />
+      <Wordmark label={label} />
     </div>
   );
 }
